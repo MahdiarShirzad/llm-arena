@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     ollama_base_url: str = "http://localhost:11434/v1"
     groq_api_key: str = ""
     gemini_api_key: str = ""
+    database_url: str = "postgresql+asyncpg://arena:arena@localhost:5432/arena"
 
 
 settings = Settings()
